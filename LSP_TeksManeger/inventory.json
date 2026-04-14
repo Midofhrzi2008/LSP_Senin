@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1776126215,
+        "nama": "olahraga",
+        "deskripsi": "Joging sore selama 30 menit",
+        "foto": "https:\/\/images.alodokter.com\/dk0z4ums3\/image\/upload\/v1605508847\/attached_image\/manfaat-lari-sore-bagi-kesehatan-tubuh.jpg",
+        "kategori": "pribadi",
+        "status": "Selesai"
+    },
+    {
+        "id": 1776133308,
+        "nama": "henset",
+        "deskripsi": "sedang belajar",
+        "foto": "https:\/\/www.bhinneka.com\/blog\/wp-content\/uploads\/2022\/02\/alat-dokter-umum.jpg",
+        "kategori": "pribadi",
+        "status": "Belum selesai"
+    }
+]
